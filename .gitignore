@@ -1,0 +1,13 @@
+/terramaster.properties
+/*.log.*
+/nameservers.bin
+/.settings/
+/bin/
+/target/
+/.classpath
+/.project
+/.pydevproject
+/_nameservers.bin
+/.idea
+/LIB
+.vscode/settings.json
